@@ -10,7 +10,7 @@ SRE and DevSecOps engineer and platform architect, based in Niterói, Brazil. I 
 - Deterministic detection (regex) combined with ML, plus a Rust (PyO3) prefilter stage
 - Excel reports and heatmaps, so findings can be reviewed by people who do not read code
 - It reports technical evidence. Legal conclusions stay with legal and privacy professionals
-- Evolving to become a Compliance and Risk Ops Intelligence familiy of tools.
+- Evolving into a family of multi-framework Compliance and Risk Ops Intelligence tools, spanning regulations and jurisdictions.
 
 I am its tech lead. Website: [databoar.com.br](https://databoar.com.br)
 
